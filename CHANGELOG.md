@@ -1,3 +1,10 @@
+## [1.4.1](https://github.com/caverac/topological-archeology/compare/v1.4.0...v1.4.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **infrastructure:** upgrade CDK so its custom resource Lambdas run on Node.js 24 ([88e7a4a](https://github.com/caverac/topological-archeology/commit/88e7a4a3985c25df1c4068d9321a7c353f0b4ff7))
+
 # [1.4.0](https://github.com/caverac/topological-archeology/compare/v1.3.1...v1.4.0) (2026-03-19)
 
 
